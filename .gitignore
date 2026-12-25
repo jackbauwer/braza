@@ -1,0 +1,17 @@
+# Entra no repositório só o jogo em si: executável, código, mapas, testes e o alinhamento das músicas prontas.
+# Pastas de trabalho, versões antigas, cache do navegador e registros de partidas ficam fora.
+/*
+!/.gitignore
+!/.gitattributes
+!/BRASA.exe
+!/LEIA-ME.md
+!/build.ps1
+!/src/
+!/mapas/
+!/testes/
+!/dados/
+/dados/*
+!/dados/youtube/
+/dados/youtube/*
+!/dados/youtube/lista.txt
+!/dados/youtube/*.alinhamento.txt

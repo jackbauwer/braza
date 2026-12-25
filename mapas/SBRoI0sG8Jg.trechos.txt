@@ -1,0 +1,3 @@
+# Trechos de "For The Love of God". Tempos em segundos de partitura.
+# livre: daqui em diante a música não tem batida constante. Antes disso o andamento é firme.
+livre 323.5

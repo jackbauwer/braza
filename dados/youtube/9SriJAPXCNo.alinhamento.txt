@@ -1,0 +1,13 @@
+BRASA alinhamento
+versao 2
+duracao 270.000
+ritmo 1.000000
+travado 1
+atraso 146
+ponto 2.4930 2.6395
+ponto 41.8600 42.0065
+ponto 93.7200 93.8665
+ponto 104.5454 104.6919
+ponto 137.5940 137.7405
+ponto 185.4680 185.6145
+ponto 229.8350 229.9815

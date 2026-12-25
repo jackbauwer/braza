@@ -1,0 +1,30 @@
+# Trechos de "Tender Surrender". Tempos em segundos de partitura.
+# livre: daqui em diante a música não tem batida constante. Antes disso o andamento é firme.
+livre 255.9
+# outro: segunda leitura do ritmo do final (partitura, segundos). Só um palpite inicial para o casador, nunca vira mapa sozinha.
+outro 255.77859 255.77859
+outro 257.57859 257.62611
+outro 257.87859 258.08799
+outro 258.17859 258.54987
+outro 258.47859 259.01175
+outro 258.77859 259.47363
+outro 259.37859 260.39739
+outro 259.67859 260.85927
+outro 259.97859 261.32115
+outro 260.27859 261.78303
+outro 260.57859 262.24491
+outro 261.77859 263.63055
+outro 262.37859 264.55431
+outro 262.97859 265.47807
+outro 264.17859 268.24935
+outro 264.77859 268.71123
+outro 265.37859 269.17311
+outro 265.97859 269.63499
+outro 266.57859 270.09687
+outro 267.17859 270.55875
+outro 267.77859 271.02063
+outro 268.37859 271.48251
+outro 268.97859 271.94439
+outro 269.57859 272.40627
+outro 270.17859 274.25379
+outro 271.97859 276.10131

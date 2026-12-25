@@ -1,0 +1,2 @@
+# segundos de partitura; do compasso 82 ao fim a batida nao e constante (rall. e "freely" na fonte)
+livre 212.3
