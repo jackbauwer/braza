@@ -3,7 +3,7 @@ versao 2
 duracao 368.000
 ritmo 1.000000
 travado 1
-atraso 146
+atraso 207
 livre 324.7170
 ponto 9.3660 9.6796
 ponto 54.6782 54.9917
