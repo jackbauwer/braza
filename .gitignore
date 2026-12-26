@@ -5,6 +5,7 @@
 !/.gitattributes
 !/BRASA.exe
 !/LEIA-ME.md
+!/README.md
 !/build.ps1
 !/src/
 !/mapas/
